@@ -5,11 +5,11 @@ using namespace std;
 
 int main()
 {
-    fstream test("./test.txt");
+    fstream test("./input.txt");
     // fstream test("./input.txt");
 
-    string out;
-    getline(test, out);
+    string program;
+    getline(test, program);
     // cout << out << "\n";
 
     string pattern = "roygbv";
@@ -17,7 +17,7 @@ int main()
     // string program = "obbvb"; // 16
     // string program = "roygbv"; // 11
     // string program = "vbgyor"; // 30
-    string program = "vvvvvv"; // 35
+    // string program = "vvvvvv"; // 35
 
     int sum = 0;
     int prev = 0;
@@ -37,7 +37,9 @@ int main()
 
         if (advance < 0)
         {
-            advance = abs(advance) + idx;
+            advance = pattern_len + advance;
+            // cout << "FUCKED!: " << advance << "! ";
+            // advance = abs(advance) + prev;
             // advance = advance % pattern_len;
         }
 
