@@ -1,7 +1,9 @@
+*.out
 .idea
 obj
 bin
 data
+*.txt
 .vscode
 *.exe
 *.o
